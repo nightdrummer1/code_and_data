@@ -1,0 +1,51 @@
+{'Co-Cr-Al':{'accuracy':0.7368024132730016,
+'f1_score':[0.9538461538461539, 0.700942587832048, 0.7563380281690141],
+'OOB':False,
+'features_important':np.array([0.03224454948094813, 0.035281034203296154, 0.0455599659386568, 0.028943296960172216, 0.025107887624144242, 0.0718849753157183, 0.02863430087976818, 0.026995979378253418, 0.02852269455953032, 0.025900426643947178, 0.027564817101635518, 0.05128925272527484, 0.02668910912709104, 0.03259331841830378, 0.030616423615992327, 0.044563526569467146, 0.02510766126463595, 0.039186915621505, 0.028018836978084178, 0.02577822437927327, 0.2856799013827316, 0.033836901831570544])
+ ,'features_use':['Ni', 'GSmagmom mean', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'MendeleevNumber mean', 'NdValence mean', 'NdValence avg_dev', 'NdUnfilled avg_dev', 'SpaceGroupNumber mean', 'SpaceGroupNumber avg_dev', 'Column avg_dev', 'Electronegativity mean', 'Electronegativity avg_dev', 'Cp_mean', 'Cp_avgdev', 'H_mean', 'H_avgdev', 'S_mean', 'S_avgdev', 'G binary', 'Label binary', 'G_BCC']},
+'Co-Ni-Al':{'accuracy':0.7677224736048266,
+'f1_score':[0.8330464716006885, 0.815403422982885, 0.5011494252873563],
+'OOB':False,
+'features_important':np.array([0.03685903239542005, 0.043275629646229406, 0.03946262746277744, 0.04179891019494674, 0.06610118925070697, 0.03523108726314782, 0.04095944995448127, 0.03205498322308097, 0.04913716252713619, 0.03451201688851993, 0.04003390144998406, 0.06340989108910292, 0.03160995936440514, 0.04518019251363921, 0.3563185707745352, 0.044055396001886654])
+ ,'features_use':['GSmagmom mean', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'MendeleevNumber range', 'NdValence mean', 'NdValence avg_dev', 'SpaceGroupNumber mean', 'SpaceGroupNumber avg_dev', 'Electronegativity mean', 'Cp_mean', 'Cp_avgdev', 'H_mean', 'H_avgdev', 'S_mean', 'Label binary', 'G_BCC']},
+'Co-Ni-Cr':{'accuracy':0.696078431372549,
+'f1_score':[0.72, 0.7400940228341168, 0.4217252396166134],
+'OOB':False,
+'features_important':np.array([0.030825761977070758, 0.04190906201305205, 0.03561076123803191, 0.03440086580694868, 0.02570159381589633, 0.06948281398173065, 0.027140688677063367, 0.02829945117473409, 0.0360665261641617, 0.028836552149489696, 0.05486447411351434, 0.03346070581119658, 0.03818848288430064, 0.05076495318133545, 0.04006293141543991, 0.030611741940998655, 0.027830300668522184, 0.333391437145615, 0.032550895840897986])
+ ,'features_use':['GSmagmom mean', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'MendeleevNumber range', 'MendeleevNumber avg_dev', 'NdValence mean', 'NdUnfilled range', 'NdUnfilled avg_dev', 'SpaceGroupNumber mean', 'SpaceGroupNumber avg_dev', 'Electronegativity mean', 'Cp_mean', 'Cp_avgdev', 'H_mean', 'S_mean', 'S_avgdev', 'G binary', 'Label binary', 'G_BCC']},
+'Fe-Co-Al':{'accuracy':0.7760180995475113,
+'f1_score':[0.8188188188188188, 0.7883755588673621, 0.5852090032154341],
+'OOB':False,
+'features_important':np.array([0.02878649654362147, 0.03310610819742156, 0.05253997836205109, 0.035880073812996814, 0.043282540772008146, 0.081621462716441, 0.033387750401691625, 0.030636258684302226, 0.0391375441397539, 0.05589779694484794, 0.03185770484611655, 0.03833486607072352, 0.04768133050051348, 0.043431788297048954, 0.0307874117702199, 0.33412834421982895, 0.03950254372041297])
+ ,'features_use':['Ni', 'GSmagmom mean', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'MendeleevNumber range', 'NdValence mean', 'NdValence avg_dev', 'NdUnfilled avg_dev', 'SpaceGroupNumber mean', 'Electronegativity mean', 'Cp_mean', 'Cp_avgdev', 'H_mean', 'S_mean', 'S_avgdev', 'Label binary', 'G_BCC']},
+'Fe-Co-Cr':{'accuracy':0.861236802413273,
+'f1_score':[0.8917525773195877, 0.9136385087305333, 0.013793103448275862],
+'OOB':False,
+'features_important':np.array([0.03645796519817827, 0.05164852544877838, 0.03274686822203109, 0.0370825619046183, 0.07715635102325738, 0.03250250954848937, 0.032028210843278906, 0.040854025290689364, 0.031292792808451014, 0.051749522613151126, 0.03519130226883844, 0.03431815719864217, 0.05773103927016946, 0.041949125233653135, 0.03167762215122029, 0.3359969826281623, 0.039616438348391035])
+ ,'features_use':['GSmagmom mean', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'MendeleevNumber range', 'NdValence mean', 'NdValence avg_dev', 'NdUnfilled avg_dev', 'SpaceGroupNumber mean', 'SpaceGroupNumber avg_dev', 'Electronegativity mean', 'Cp_mean', 'Cp_avgdev', 'H_mean', 'S_mean', 'S_avgdev', 'Label binary', 'G_BCC']},
+'Fe-Co-Ni':{'accuracy':0.8763197586726998,
+'f1_score':[0.9016786570743405, 0.8333333333333334],
+'OOB':False,
+'features_important':np.array([0.07383799156007864, 0.06869374754372878, 0.08349880995269482, 0.07194578129058271, 0.0744007555622192, 0.09931548065936918, 0.08492298836791551, 0.3665391829818526, 0.07684526208155862])
+ ,'features_use':['GSvolume_pa mean', 'GSvolume_pa avg_dev', 'NdValence mean', 'SpaceGroupNumber mean', 'Cp_avgdev', 'H_mean', 'S_mean', 'Label binary', 'G_BCC']},
+'Fe-Cr-Al':{'accuracy':0.8996983408748115,
+'f1_score':[0.9423076923076923, 0.9104683195592287, 0.8571428571428571],
+'OOB':False,
+'features_important':np.array([0.056787862097879956, 0.059048042783177844, 0.053580094811479656, 0.05818347412159668, 0.08856639681826896, 0.05003204653844498, 0.05983670831043006, 0.05096565286568608, 0.07322223789475152, 0.05744034455803218, 0.33550160151925557, 0.056835537680996674])
+ ,'features_use':['GSmagmom mean', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'MendeleevNumber range', 'NdValence mean', 'SpaceGroupNumber mean', 'Electronegativity mean', 'Cp_avgdev', 'H_mean', 'S_mean', 'Label binary', 'G_BCC']},
+'Fe-Ni-Al':{'accuracy':0.6583710407239819,
+'f1_score':[0.6269070735090153, 0.7097608274078863, 0.5104166666666666],
+'OOB':False,
+'features_important':np.array([0.04396853463150577, 0.05198400485592138, 0.05179651029893387, 0.05439122052816021, 0.07346377321349538, 0.04727606488621213, 0.055608976980138294, 0.04882416566268613, 0.049440280902227136, 0.0715191599338071, 0.05381262302115285, 0.344039830683141, 0.0538748544026187])
+ ,'features_use':['GSmagmom mean', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'MendeleevNumber range', 'NdValence mean', 'SpaceGroupNumber mean', 'Electronegativity mean', 'Cp_mean', 'Cp_avgdev', 'H_mean', 'S_mean', 'Label binary', 'G_BCC']},
+'Fe-Ni-Cr':{'accuracy':0.861236802413273,
+'f1_score':[0.9429928741092637, 0.8895631067961165, 0.14814814814814814],
+'OOB':False,
+'features_important':np.array([0.0660606657570441, 0.07121691385479369, 0.09445632178775858, 0.07567296297832833, 0.07396801762771792, 0.0857129634689055, 0.06857104650876004, 0.39396156137135147, 0.07037954664534042])
+ ,'features_use':['GSmagmom mean', 'GSvolume_pa avg_dev', 'NdValence mean', 'Electronegativity mean', 'Cp_avgdev', 'H_mean', 'S_mean', 'Label binary', 'G_BCC']},
+'Ni-Cr-Al':{'accuracy':0.8491704374057315,
+'f1_score':[0.8888888888888888, 0.8412698412698413, 0.8525641025641025],
+'OOB':False,
+'features_important':np.array([0.03710776084132859, 0.03440287999569989, 0.044349855121498555, 0.04087457291695979, 0.07084530725951713, 0.04173777830669337, 0.035723138622951685, 0.037203875666107555, 0.04966637162100754, 0.037829141720454984, 0.03871660735801348, 0.05939711802727318, 0.03550928302934674, 0.05103204327674216, 0.033161164460498015, 0.3114473350156362, 0.04099576676027115])
+ ,'features_use':['Ni', 'GSmagmom mean', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'NdValence mean', 'SpaceGroupNumber mean', 'Column range', 'Column avg_dev', 'Electronegativity mean', 'Cp_mean', 'Cp_avgdev', 'H_mean', 'H_avgdev', 'S_mean', 'G binary', 'Label binary', 'G_BCC']},
+}

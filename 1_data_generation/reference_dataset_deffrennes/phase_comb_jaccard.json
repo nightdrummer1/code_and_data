@@ -1,0 +1,677 @@
+{
+    "Al-Cu-Mg->Al-Cu-Si": {
+        "1phases": {
+            "jaccard": 0.9819,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.0543,
+            "share": 3
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3454
+    },
+    "Al-Cu-Mg->Al-Cu-Zn": {
+        "1phases": {
+            "jaccard": 0.6732,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2244
+    },
+    "Al-Cu-Mg->Al-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.9702,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.1043,
+            "share": 4
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3582
+    },
+    "Al-Cu-Mg->Al-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.992,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.5794,
+            "share": 6
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.5238
+    },
+    "Al-Cu-Mg->Al-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.9595,
+            "share": 2
+        },
+        "2phases": {
+            "jaccard": 0.0485,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.336
+    },
+    "Al-Cu-Mg->Cu-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.9649,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.3235,
+            "share": 7
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.4295
+    },
+    "Al-Cu-Mg->Cu-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.9851,
+            "share": 5
+        },
+        "2phases": {
+            "jaccard": 0.5108,
+            "share": 9
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.4986
+    },
+    "Al-Cu-Mg->Cu-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.9019,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.0311,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.311
+    },
+    "Al-Cu-Mg->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.9125,
+            "share": 2
+        },
+        "2phases": {
+            "jaccard": 0.0424,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3183
+    },
+    "Al-Cu-Si->Al-Cu-Zn": {
+        "1phases": {
+            "jaccard": 0.4938,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0061,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.1666
+    },
+    "Al-Cu-Si->Al-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.8317,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.1343,
+            "share": 3
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.322
+    },
+    "Al-Cu-Si->Al-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.981,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.1494,
+            "share": 1
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3768
+    },
+    "Al-Cu-Si->Al-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.8083,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.7339,
+            "share": 4
+        },
+        "3phases": {
+            "jaccard": 0.3106,
+            "share": 4
+        },
+        "jaccard": 0.6176
+    },
+    "Al-Cu-Si->Cu-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.7857,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2619
+    },
+    "Al-Cu-Si->Cu-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.9033,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.0113,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3049
+    },
+    "Al-Cu-Si->Cu-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.7349,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.0866,
+            "share": 1
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2738
+    },
+    "Al-Cu-Si->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.4062,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.2458,
+            "share": 1
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2173
+    },
+    "Al-Cu-Zn->Al-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.5696,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.1899
+    },
+    "Al-Cu-Zn->Al-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.8345,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2782
+    },
+    "Al-Cu-Zn->Al-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.5826,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.1942
+    },
+    "Al-Cu-Zn->Cu-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.5534,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.1845
+    },
+    "Al-Cu-Zn->Cu-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.5843,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.1948
+    },
+    "Al-Cu-Zn->Cu-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.469,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.1563
+    },
+    "Al-Cu-Zn->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.5787,
+            "share": 1
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.1929
+    },
+    "Al-Mg-Si->Al-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.9971,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.2879,
+            "share": 4
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.4283
+    },
+    "Al-Mg-Si->Al-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.967,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.1668,
+            "share": 4
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3779
+    },
+    "Al-Mg-Si->Cu-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.9818,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.546,
+            "share": 7
+        },
+        "3phases": {
+            "jaccard": 0.0525,
+            "share": 1
+        },
+        "jaccard": 0.5268
+    },
+    "Al-Mg-Si->Cu-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.8667,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.044,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3036
+    },
+    "Al-Mg-Si->Cu-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.8029,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.0106,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2712
+    },
+    "Al-Mg-Si->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.9254,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.6106,
+            "share": 7
+        },
+        "3phases": {
+            "jaccard": 0.0563,
+            "share": 1
+        },
+        "jaccard": 0.5308
+    },
+    "Al-Mg-Zn->Al-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.9933,
+            "share": 2
+        },
+        "2phases": {
+            "jaccard": 0.1257,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.373
+    },
+    "Al-Mg-Zn->Cu-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.996,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.0716,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3559
+    },
+    "Al-Mg-Zn->Cu-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.9724,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.1519,
+            "share": 4
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3748
+    },
+    "Al-Mg-Zn->Cu-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.9725,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.04,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3375
+    },
+    "Al-Mg-Zn->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.9775,
+            "share": 2
+        },
+        "2phases": {
+            "jaccard": 0.0623,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3466
+    },
+    "Al-Si-Zn->Cu-Mg-Si": {
+        "1phases": {
+            "jaccard": 0.973,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.3243
+    },
+    "Al-Si-Zn->Cu-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.8649,
+            "share": 2
+        },
+        "2phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2883
+    },
+    "Al-Si-Zn->Cu-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.8077,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.5221,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.4433
+    },
+    "Al-Si-Zn->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.8837,
+            "share": 2
+        },
+        "2phases": {
+            "jaccard": 0.7229,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.5355
+    },
+    "Cu-Mg-Si->Cu-Mg-Zn": {
+        "1phases": {
+            "jaccard": 0.852,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.444,
+            "share": 7
+        },
+        "3phases": {
+            "jaccard": 0.0396,
+            "share": 1
+        },
+        "jaccard": 0.4452
+    },
+    "Cu-Mg-Si->Cu-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.7667,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.0383,
+            "share": 5
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2683
+    },
+    "Cu-Mg-Si->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.84,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.4229,
+            "share": 7
+        },
+        "3phases": {
+            "jaccard": 0.0488,
+            "share": 1
+        },
+        "jaccard": 0.4372
+    },
+    "Cu-Mg-Zn->Cu-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.8525,
+            "share": 4
+        },
+        "2phases": {
+            "jaccard": 0.0397,
+            "share": 4
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2974
+    },
+    "Cu-Mg-Zn->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.7064,
+            "share": 2
+        },
+        "2phases": {
+            "jaccard": 0.041,
+            "share": 2
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.2491
+    },
+    "Cu-Si-Zn->Mg-Si-Zn": {
+        "1phases": {
+            "jaccard": 0.2954,
+            "share": 3
+        },
+        "2phases": {
+            "jaccard": 0.2506,
+            "share": 4
+        },
+        "3phases": {
+            "jaccard": 0.0,
+            "share": 0
+        },
+        "jaccard": 0.182
+    }
+}

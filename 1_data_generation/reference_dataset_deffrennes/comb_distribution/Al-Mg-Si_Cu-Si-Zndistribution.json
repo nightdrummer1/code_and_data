@@ -1,0 +1,234 @@
+{
+    "dev_sys": {
+        "1phases": {
+            "LIQUID": [
+                0.005926726254788331,
+                4
+            ],
+            "FCC_A1": [
+                0.04,
+                66
+            ],
+            "HCP_A3": [
+                0.04,
+                2
+            ],
+            "DIAMOND_A4": [
+                0.04,
+                0
+            ]
+        },
+        "2phases": {
+            "LIQUID+MG2SI": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+FCC_A1": [
+                0.0,
+                0
+            ],
+            "MG2SI+FCC_A1": [
+                0.0,
+                0
+            ],
+            "MG2SI+HCP_A3": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+MG2SI": [
+                0.0,
+                0
+            ],
+            "MG2SI+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "FCC_A1+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "HCP_A3+LIQUID": [
+                0.01999337089824329,
+                1
+            ],
+            "LIQUID+HCP_A3": [
+                0.02999005634736493,
+                2
+            ],
+            "FCC_A1+MG2SI": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LIQUID": [
+                0.0,
+                0
+            ],
+            "HCP_A3+MG2SI": [
+                0.0,
+                0
+            ]
+        },
+        "3phases": {
+            "DIAMOND_A4+MG2SI+FCC_A1": [
+                0.0,
+                0
+            ],
+            "MG2SI+DIAMOND_A4+FCC_A1": [
+                0.0,
+                0
+            ],
+            "MG2SI+FCC_A1+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "LIQUID+MG2SI+FCC_A1": [
+                0.0,
+                0
+            ],
+            "LIQUID+MG2SI+HCP_A3": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+FCC_A1+MG2SI": [
+                0.0,
+                0
+            ],
+            "FCC_A1+DIAMOND_A4+MG2SI": [
+                0.0,
+                0
+            ],
+            "FCC_A1+MG2SI+DIAMOND_A4": [
+                0.0,
+                0
+            ]
+        }
+    },
+    "train_sys": {
+        "1phases": {
+            "LIQUID": [
+                0.04,
+                1693
+            ],
+            "FCC_A1": [
+                0.04,
+                129
+            ],
+            "HCP_A3": [
+                0.03167329796640141,
+                19
+            ],
+            "DIAMOND_A4": [
+                0.02,
+                3
+            ]
+        },
+        "2phases": {
+            "LIQUID+MG2SI": [
+                0.005093004896942186,
+                218
+            ],
+            "DIAMOND_A4+FCC_A1": [
+                0.02022707410420999,
+                178
+            ],
+            "MG2SI+FCC_A1": [
+                0.0,
+                0
+            ],
+            "MG2SI+HCP_A3": [
+                0.005,
+                29
+            ],
+            "DIAMOND_A4+MG2SI": [
+                0.011087345056212164,
+                51
+            ],
+            "MG2SI+DIAMOND_A4": [
+                0.007500331521018432,
+                14
+            ],
+            "FCC_A1+DIAMOND_A4": [
+                0.03299787854680456,
+                33
+            ],
+            "HCP_A3+LIQUID": [
+                0.032494199535962866,
+                25
+            ],
+            "LIQUID+HCP_A3": [
+                0.04,
+                121
+            ],
+            "FCC_A1+MG2SI": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1": [
+                0.04,
+                176
+            ],
+            "FCC_A1+LIQUID": [
+                0.04,
+                59
+            ],
+            "HCP_A3+MG2SI": [
+                0.01,
+                1
+            ]
+        },
+        "3phases": {
+            "DIAMOND_A4+MG2SI+FCC_A1": [
+                0.0,
+                0
+            ],
+            "MG2SI+DIAMOND_A4+FCC_A1": [
+                0.0,
+                0
+            ],
+            "MG2SI+FCC_A1+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "LIQUID+MG2SI+FCC_A1": [
+                0.0,
+                0
+            ],
+            "LIQUID+MG2SI+HCP_A3": [
+                0.00824084078184854,
+                89
+            ],
+            "DIAMOND_A4+FCC_A1+MG2SI": [
+                0.0,
+                0
+            ],
+            "FCC_A1+DIAMOND_A4+MG2SI": [
+                0.0,
+                0
+            ],
+            "FCC_A1+MG2SI+DIAMOND_A4": [
+                0.0,
+                0
+            ]
+        },
+        "1phases_comb_total": [
+            0.1316732979664014,
+            1844
+        ],
+        "2phases_comb_total": [
+            0.24439983366115023,
+            905
+        ],
+        "3phases_comb_total": [
+            0.00824084078184854,
+            89
+        ],
+        "all_phases_comb": [
+            0.3843139724094002,
+            2838.0
+        ]
+    }
+}

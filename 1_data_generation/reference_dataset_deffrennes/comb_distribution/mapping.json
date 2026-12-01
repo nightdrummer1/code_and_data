@@ -1,0 +1,12 @@
+{
+    "Al-Cu-Mg": "Al-Mg-Si",
+    "Al-Cu-Si": "Al-Si-Zn",
+    "Al-Cu-Zn": "Al-Si-Zn",
+    "Al-Mg-Si": "Al-Si-Zn",
+    "Al-Mg-Zn": "Al-Mg-Si",
+    "Al-Si-Zn": "Al-Mg-Si",
+    "Cu-Mg-Si": "Al-Mg-Si",
+    "Cu-Mg-Zn": "Al-Mg-Si",
+    "Cu-Si-Zn": "Al-Si-Zn",
+    "Mg-Si-Zn": "Al-Si-Zn"
+}

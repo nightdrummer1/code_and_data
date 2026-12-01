@@ -1,0 +1,666 @@
+{
+    "dev_sys": {
+        "1phases": {
+            "LIQUID": [
+                0.012658227848101266,
+                963
+            ],
+            "FCC_A1": [
+                0.012658227848101266,
+                20
+            ],
+            "GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LAVES_C15": [
+                0.0,
+                0
+            ],
+            "HCP_A3": [
+                0.012658227848101266,
+                4
+            ]
+        },
+        "2phases": {
+            "LIQUID+LAVES_C14": [
+                0.005589330375725028,
+                67
+            ],
+            "LAVES_C14+LIQUID": [
+                0.0020137959710729023,
+                13
+            ],
+            "FCC_A1+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1": [
+                0.012658227848101266,
+                106
+            ],
+            "LIQUID+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LIQUID+HCP_A3": [
+                0.009261958177084185,
+                29
+            ],
+            "LAVES_C14+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+CUMG2": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+CUMG2": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+FCC_A1": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LIQUID+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LIQUID": [
+                0.012658227848101266,
+                40
+            ],
+            "CUMG2+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LIQUID+CUMG2": [
+                0.0,
+                0
+            ],
+            "FCC_A1+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "ALCU_THETA+FCC_A1": [
+                0.0,
+                0
+            ],
+            "CUMG2+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+V_MG2ZN11": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+S_PHASE": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "ALCU_THETA+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+FCC_A1": [
+                0.0,
+                0
+            ],
+            "HCP_A3+LIQUID": [
+                0.012658227848101266,
+                11
+            ],
+            "ALCU_DELTA+ALCU_ZETA": [
+                0.0,
+                0
+            ],
+            "FCC_A1+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "S_PHASE+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA+ALCU_ZETA": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+ALCU_DELTA": [
+                0.0,
+                0
+            ]
+        },
+        "3phases": {
+            "FCC_A1+LAVES_C14+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_THETA+S_PHASE": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+S_PHASE+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C14+CUMG2": [
+                0.0,
+                0
+            ],
+            "LIQUID+S_PHASE+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_ETA+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "LIQUID+ALCU_THETA+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+ALCU_DELTA+V_MG2ZN11": [
+                0.0,
+                0
+            ],
+            "S_PHASE+V_MG2ZN11+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C14+S_PHASE": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C15+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+FCC_A1+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+S_PHASE+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+V_MG2ZN11+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+CUMG2+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+ALCU_DELTA+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_THETA+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "ALCU_ZETA+V_MG2ZN11+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "ALCU_DELTA+V_MG2ZN11+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+LAVES_C14+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "ALCU_DELTA+V_MG2ZN11+ALCU_ZETA": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C14+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+LIQUID+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "ALCU_THETA+V_MG2ZN11+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+CUMG2+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LIQUID+ALCU_THETA+FCC_A1": [
+                0.0,
+                0
+            ],
+            "S_PHASE+V_MG2ZN11+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "S_PHASE+LAVES_C14+LIQUID": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+S_PHASE+V_MG2ZN11": [
+                0.0,
+                0
+            ],
+            "ALCU_ZETA+V_MG2ZN11+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LAVES_C14+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+V_MG2ZN11+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+LIQUID+CUMG2": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA+ALCU_THETA+V_MG2ZN11": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+CUMG2+LIQUID": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_ZETA+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_DELTA+ALCU_ZETA": [
+                0.0,
+                0
+            ],
+            "ALCU_DELTA+LAVES_C14+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_ZETA+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "ALCU_THETA+V_MG2ZN11+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+S_PHASE+LIQUID": [
+                0.0,
+                0
+            ]
+        }
+    },
+    "train_sys": {
+        "1phases": {
+            "LIQUID": [
+                0.003498376441147948,
+                524
+            ],
+            "FCC_A1": [
+                0.012658227848101266,
+                163
+            ],
+            "GAMMA_D83": [
+                0.009096659016627297,
+                22
+            ],
+            "LAVES_C15": [
+                0.006724027976487666,
+                17
+            ],
+            "HCP_A3": [
+                0.0067229790679818584,
+                16
+            ]
+        },
+        "2phases": {
+            "LIQUID+LAVES_C14": [
+                0.00011302475721748088,
+                11
+            ],
+            "LAVES_C14+LIQUID": [
+                8.990841786933979e-05,
+                5
+            ],
+            "FCC_A1+LAVES_C15": [
+                0.003540352035194288,
+                179
+            ],
+            "LIQUID+FCC_A1": [
+                0.0009426263903248214,
+                27
+            ],
+            "LIQUID+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LIQUID+HCP_A3": [
+                0.002199786709679532,
+                57
+            ],
+            "LAVES_C14+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+CUMG2": [
+                0.008511746627077148,
+                156
+            ],
+            "LAVES_C14+CUMG2": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+FCC_A1": [
+                0.009631510193358169,
+                140
+            ],
+            "FCC_A1+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LIQUID+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LIQUID": [
+                0.0017260873014904243,
+                12
+            ],
+            "CUMG2+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LIQUID+CUMG2": [
+                0.004153579364130195,
+                20
+            ],
+            "FCC_A1+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "ALCU_THETA+FCC_A1": [
+                0.0,
+                0
+            ],
+            "CUMG2+LAVES_C15": [
+                0.0024865660690435716,
+                11
+            ],
+            "LAVES_C14+V_MG2ZN11": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+S_PHASE": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "ALCU_THETA+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+FCC_A1": [
+                0.0036926826265542977,
+                6
+            ],
+            "HCP_A3+LIQUID": [
+                0.009495069894458807,
+                17
+            ],
+            "ALCU_DELTA+ALCU_ZETA": [
+                0.0,
+                0
+            ],
+            "FCC_A1+GAMMA_D83": [
+                0.0015822784810126582,
+                1
+            ],
+            "S_PHASE+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA+ALCU_ZETA": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+ALCU_DELTA": [
+                0.0,
+                0
+            ]
+        },
+        "3phases": {
+            "FCC_A1+LAVES_C14+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_THETA+S_PHASE": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+S_PHASE+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C14+CUMG2": [
+                0.0,
+                0
+            ],
+            "LIQUID+S_PHASE+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_ETA+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "LIQUID+ALCU_THETA+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+ALCU_DELTA+V_MG2ZN11": [
+                0.0,
+                0
+            ],
+            "S_PHASE+V_MG2ZN11+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C14+S_PHASE": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C15+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+FCC_A1+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+S_PHASE+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+V_MG2ZN11+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+CUMG2+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+ALCU_DELTA+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_THETA+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "ALCU_ZETA+V_MG2ZN11+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "ALCU_DELTA+V_MG2ZN11+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+LAVES_C14+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "ALCU_DELTA+V_MG2ZN11+ALCU_ZETA": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C14+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+LIQUID+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "ALCU_THETA+V_MG2ZN11+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+CUMG2+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LIQUID+ALCU_THETA+FCC_A1": [
+                0.0,
+                0
+            ],
+            "S_PHASE+V_MG2ZN11+ALCU_THETA": [
+                0.0,
+                0
+            ],
+            "S_PHASE+LAVES_C14+LIQUID": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+S_PHASE+V_MG2ZN11": [
+                0.0,
+                0
+            ],
+            "ALCU_ZETA+V_MG2ZN11+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LAVES_C14+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+V_MG2ZN11+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+LIQUID+CUMG2": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA+ALCU_THETA+V_MG2ZN11": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+CUMG2+LIQUID": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_ZETA+ALCU_DELTA": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_DELTA+ALCU_ZETA": [
+                0.0,
+                0
+            ],
+            "ALCU_DELTA+LAVES_C14+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "V_MG2ZN11+ALCU_ZETA+ALCU_ETA": [
+                0.0,
+                0
+            ],
+            "ALCU_THETA+V_MG2ZN11+S_PHASE": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+S_PHASE+LIQUID": [
+                0.0,
+                0
+            ]
+        },
+        "1phases_comb_total": [
+            0.03870027035034604,
+            742
+        ],
+        "2phases_comb_total": [
+            0.048165218867410736,
+            642
+        ],
+        "3phases_comb_total": [
+            0.0,
+            0
+        ],
+        "all_phases_comb": [
+            0.08686548921775678,
+            1384.0
+        ]
+    }
+}

@@ -1,0 +1,51 @@
+{'Al-Cu-Mg':{'accuracy':0.7285067873303167,
+'f1_score':[0.8292682926829268, 0.7904477611940298, 0.32754342431761785],
+'OOB':False,
+'features_important':np.array([0.0347698801692471, 0.04069174213088465, 0.03256255672642634, 0.04318640382218863, 0.03510232515168679, 0.03828059045690901, 0.03915844830510827, 0.039161274743704386, 0.03493642217378508, 0.0478271276861322, 0.054418793319381424, 0.05441833153189236, 0.03492148097295383, 0.05382206873737983, 0.057266275610346716, 0.039880773237227496, 0.31959550522474595])
+ ,'features_use':['Number mean', 'MendeleevNumber mean', 'MeltingT avg_dev', 'Column avg_dev', 'Electronegativity mean', 'Electronegativity avg_dev', 'GSvolume_pa mean', 'S mean', 'HeatCont mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus avg_dev', 'Cp mean', 'Cp avg_dev', 'Gex Liq', 'G binary', 'Label binary']},
+'Mg-Si-Zn':{'accuracy':0.9147812971342383,
+'f1_score':[0.9666666666666667, 0.884102564102564, 0.9313543599257885],
+'OOB':False,
+'features_important':np.array([0.04087650445801876, 0.045913056362243986, 0.043905441535554715, 0.04089462081292521, 0.048374445192361094, 0.05906664164389518, 0.06363931468589698, 0.043001650507907586, 0.043346812814572235, 0.04347056743307446, 0.039513219288626784, 0.03930765624511624, 0.04253991410001807, 0.0690352132250783, 0.06049939185118649, 0.04621242909235165, 0.23040312075117225])
+ ,'features_use':['MendeleevNumber mean', 'MeltingT avg_dev', 'Column avg_dev', 'Electronegativity avg_dev', 'GSvolume_pa mean', 'S mean', 'HeatCont mean', 'HeatCont avg_dev', 'Sfus mean', 'Sfus avg_dev', 'Hfus mean', 'Hfus avg_dev', 'Cp mean', 'Cp avg_dev', 'Gex Liq', 'G binary', 'Label binary']},
+'Al-Cu-Si':{'accuracy':0.6862745098039216,
+'f1_score':[0.7735849056603774, 0.5972762645914397, 0.7404479578392622],
+'OOB':False,
+'features_important':np.array([0.06915451676297472, 0.07849521395709225, 0.07452215053942932, 0.07780017715790649, 0.07333072142292417, 0.07633303355645132, 0.1013124962754829, 0.1008949102105259, 0.348156780117213])
+ ,'features_use':['MendeleevNumber mean', 'Column avg_dev', 'GSvolume_pa mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus avg_dev', 'Cp avg_dev', 'Gex Liq', 'Label binary']},
+'Al-Cu-Zn':{'accuracy':0.6787330316742082,
+'f1_score':[0.7496947496947497, 0.7244094488188977, 0.26537216828478966],
+'OOB':False,
+'features_important':np.array([0.028229188102471395, 0.0317171051245621, 0.02653413159129076, 0.047627320568172725, 0.03601696175191702, 0.030063874589026072, 0.03135950319651535, 0.03465371506114973, 0.03042093944907663, 0.031595201737634915, 0.038592569730129214, 0.03175808076252382, 0.04052323107460424, 0.037387877020295085, 0.034841064912427736, 0.04677012136241068, 0.02796356475217981, 0.06486171417014394, 0.05432055135976206, 0.029411961849046528, 0.2653513218346603])
+ ,'features_use':['Number mean', 'MendeleevNumber mean', 'MendeleevNumber avg_dev', 'MeltingT avg_dev', 'Column avg_dev', 'CovalentRadius avg_dev', 'Electronegativity mean', 'Electronegativity avg_dev', 'NValence mean', 'GSvolume_pa mean', 'S mean', 'HeatCont mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus mean', 'Hfus avg_dev', 'Cp mean', 'Cp avg_dev', 'Gex Liq', 'G binary', 'Label binary']},
+'Al-Mg-Si':{'accuracy':0.9849170437405732,
+'f1_score':[0.9863013698630136, 0.9748743718592965, 0.9893438025799215],
+'OOB':False,
+'features_important':np.array([0.06203270825528071, 0.06239215981751862, 0.06187439834628841, 0.06260976502557983, 0.062305608914714164, 0.056876124682584905, 0.06627858768397785, 0.05938656490277652, 0.05969472766161189, 0.09614921798626508, 0.07976921092398802, 0.270630925799414])
+ ,'features_use':['MendeleevNumber mean', 'MeltingT avg_dev', 'Column avg_dev', 'Electronegativity avg_dev', 'GSvolume_pa mean', 'S mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus avg_dev', 'Cp avg_dev', 'Gex Liq', 'Label binary']},
+'Al-Mg-Zn':{'accuracy':0.9321266968325792,
+'f1_score':[0.9610645638245441, 0.8656716417910447, 0.0],
+'OOB':False,
+'features_important':np.array([0.05455249069915068, 0.05949246257990899, 0.0514924048997588, 0.05105074343733458, 0.05630192677036463, 0.05807317746141999, 0.06926225608336557, 0.05138445373177987, 0.05849185927784375, 0.05790277569585342, 0.05411087749435031, 0.07618561336719122, 0.3016989585016782])
+ ,'features_use':['MendeleevNumber mean', 'Column avg_dev', 'CovalentRadius avg_dev', 'Electronegativity mean', 'Electronegativity avg_dev', 'GSvolume_pa mean', 'S mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus avg_dev', 'Cp avg_dev', 'Gex Liq', 'Label binary']},
+'Al-Si-Zn':{'accuracy':0.9909502262443439,
+'f1_score':[0.9523809523809523, 0.9945255474452555, 0.9802816901408451],
+'OOB':False,
+'features_important':np.array([0.029595655724656642, 0.022402518086569043, 0.029218163100653925, 0.02385350256271821, 0.022774918529862777, 0.020385672841622463, 0.030361999270153886, 0.021452851647030837, 0.02820445171608614, 0.018370141471526737, 0.018581835514397294, 0.029004633557763254, 0.03204079809246338, 0.02207817678673558, 0.025399448494135154, 0.02225641914667128, 0.03185390601196734, 0.023707841610579525, 0.025200683596403293, 0.0205589124533398, 0.044504090084425, 0.03692239168811117, 0.02742607156575365, 0.03986333759189273, 0.02721299389688313, 0.04042411142928625, 0.03916868342808519, 0.02944410735737703, 0.21773168274284932])
+ ,'features_use':['Si', 'Number mean', 'MendeleevNumber mean', 'MendeleevNumber avg_dev', 'AtomicWeight mean', 'MeltingT mean', 'MeltingT avg_dev', 'Column mean', 'Column avg_dev', 'CovalentRadius mean', 'CovalentRadius avg_dev', 'Electronegativity mean', 'Electronegativity avg_dev', 'NsValence mean', 'NValence mean', 'NUnfilled avg_dev', 'GSvolume_pa mean', 'GSvolume_pa avg_dev', 'S mean', 'HeatCont mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus mean', 'Hfus avg_dev', 'Cp mean', 'Cp avg_dev', 'Gex Liq', 'G binary', 'Label binary']},
+'Cu-Mg-Si':{'accuracy':0.8861236802413273,
+'f1_score':[0.6842105263157895, 0.7608346709470305, 0.9291813159216474],
+'OOB':False,
+'features_important':np.array([0.0646112418709388, 0.07683821298507457, 0.06403328204463675, 0.06716604090489602, 0.058972634984021235, 0.06386119288948919, 0.06352427676546324, 0.059979692349504975, 0.08913625030732529, 0.08153476008265896, 0.31034241481599106])
+ ,'features_use':['MendeleevNumber mean', 'MeltingT avg_dev', 'Electronegativity avg_dev', 'GSvolume_pa mean', 'S mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus avg_dev', 'Cp avg_dev', 'Gex Liq', 'Label binary']},
+'Cu-Mg-Zn':{'accuracy':0.7616892911010558,
+'f1_score':[0.7333333333333333, 0.8413021363173957, 0.06796116504854369],
+'OOB':False,
+'features_important':np.array([0.04825389404545695, 0.049795895237499256, 0.04795342644698895, 0.05822501778303762, 0.05416852358943155, 0.05455840777249417, 0.05276131507223212, 0.06616790048959946, 0.050437338524856906, 0.05104354136449263, 0.07555733091551133, 0.06602236285339129, 0.32505504590500783])
+ ,'features_use':['MendeleevNumber mean', 'Column avg_dev', 'Electronegativity avg_dev', 'GSvolume_pa mean', 'S mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus mean', 'Hfus avg_dev', 'Cp mean', 'Cp avg_dev', 'Gex Liq', 'Label binary']},
+'Cu-Si-Zn':{'accuracy':0.693815987933635,
+'f1_score':[0.7764705882352941, 0.7214035087719298, 0.6433301797540208],
+'OOB':False,
+'features_important':np.array([0.07408540240097806, 0.07130811455178025, 0.078272014553929, 0.08222194543106322, 0.06668368747117914, 0.07895072372832583, 0.09020741892292199, 0.11651577742880982, 0.3417549155110128])
+ ,'features_use':['Electronegativity avg_dev', 'GSvolume_pa mean', 'Sfus mean', 'Sfus avg_dev', 'Hfus mean', 'Hfus avg_dev', 'Cp avg_dev', 'Gex Liq', 'Label binary']},
+}

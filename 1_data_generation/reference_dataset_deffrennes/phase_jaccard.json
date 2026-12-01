@@ -1,0 +1,182 @@
+{
+    "Al-Cu-Mg->Al-Cu-Si": {
+        "jaccard": 0.3698,
+        "share": 4
+    },
+    "Al-Cu-Mg->Al-Cu-Zn": {
+        "jaccard": 0.2794,
+        "share": 1
+    },
+    "Al-Cu-Mg->Al-Mg-Si": {
+        "jaccard": 0.3986,
+        "share": 3
+    },
+    "Al-Cu-Mg->Al-Mg-Zn": {
+        "jaccard": 0.7389,
+        "share": 4
+    },
+    "Al-Cu-Mg->Al-Si-Zn": {
+        "jaccard": 0.4639,
+        "share": 2
+    },
+    "Al-Cu-Mg->Cu-Mg-Si": {
+        "jaccard": 0.3606,
+        "share": 5
+    },
+    "Al-Cu-Mg->Cu-Mg-Zn": {
+        "jaccard": 0.8073,
+        "share": 7
+    },
+    "Al-Cu-Mg->Cu-Si-Zn": {
+        "jaccard": 0.3098,
+        "share": 3
+    },
+    "Al-Cu-Mg->Mg-Si-Zn": {
+        "jaccard": 0.3436,
+        "share": 2
+    },
+    "Al-Cu-Si->Al-Cu-Zn": {
+        "jaccard": 0.2312,
+        "share": 3
+    },
+    "Al-Cu-Si->Al-Mg-Si": {
+        "jaccard": 0.5944,
+        "share": 4
+    },
+    "Al-Cu-Si->Al-Mg-Zn": {
+        "jaccard": 0.4273,
+        "share": 3
+    },
+    "Al-Cu-Si->Al-Si-Zn": {
+        "jaccard": 0.7367,
+        "share": 3
+    },
+    "Al-Cu-Si->Cu-Mg-Si": {
+        "jaccard": 0.4373,
+        "share": 4
+    },
+    "Al-Cu-Si->Cu-Mg-Zn": {
+        "jaccard": 0.3862,
+        "share": 4
+    },
+    "Al-Cu-Si->Cu-Si-Zn": {
+        "jaccard": 0.5688,
+        "share": 4
+    },
+    "Al-Cu-Si->Mg-Si-Zn": {
+        "jaccard": 0.5517,
+        "share": 3
+    },
+    "Al-Cu-Zn->Al-Mg-Si": {
+        "jaccard": 0.1806,
+        "share": 1
+    },
+    "Al-Cu-Zn->Al-Mg-Zn": {
+        "jaccard": 0.4857,
+        "share": 1
+    },
+    "Al-Cu-Zn->Al-Si-Zn": {
+        "jaccard": 0.3574,
+        "share": 1
+    },
+    "Al-Cu-Zn->Cu-Mg-Si": {
+        "jaccard": 0.1618,
+        "share": 1
+    },
+    "Al-Cu-Zn->Cu-Mg-Zn": {
+        "jaccard": 0.271,
+        "share": 1
+    },
+    "Al-Cu-Zn->Cu-Si-Zn": {
+        "jaccard": 0.1757,
+        "share": 1
+    },
+    "Al-Cu-Zn->Mg-Si-Zn": {
+        "jaccard": 0.3348,
+        "share": 1
+    },
+    "Al-Mg-Si->Al-Mg-Zn": {
+        "jaccard": 0.5628,
+        "share": 3
+    },
+    "Al-Mg-Si->Al-Si-Zn": {
+        "jaccard": 0.7901,
+        "share": 3
+    },
+    "Al-Mg-Si->Cu-Mg-Si": {
+        "jaccard": 0.7666,
+        "share": 5
+    },
+    "Al-Mg-Si->Cu-Mg-Zn": {
+        "jaccard": 0.3989,
+        "share": 3
+    },
+    "Al-Mg-Si->Cu-Si-Zn": {
+        "jaccard": 0.6315,
+        "share": 4
+    },
+    "Al-Mg-Si->Mg-Si-Zn": {
+        "jaccard": 0.8423,
+        "share": 4
+    },
+    "Al-Mg-Zn->Al-Si-Zn": {
+        "jaccard": 0.6709,
+        "share": 2
+    },
+    "Al-Mg-Zn->Cu-Mg-Si": {
+        "jaccard": 0.3749,
+        "share": 3
+    },
+    "Al-Mg-Zn->Cu-Mg-Zn": {
+        "jaccard": 0.6216,
+        "share": 4
+    },
+    "Al-Mg-Zn->Cu-Si-Zn": {
+        "jaccard": 0.4748,
+        "share": 3
+    },
+    "Al-Mg-Zn->Mg-Si-Zn": {
+        "jaccard": 0.519,
+        "share": 2
+    },
+    "Al-Si-Zn->Cu-Mg-Si": {
+        "jaccard": 0.6184,
+        "share": 3
+    },
+    "Al-Si-Zn->Cu-Mg-Zn": {
+        "jaccard": 0.4623,
+        "share": 2
+    },
+    "Al-Si-Zn->Cu-Si-Zn": {
+        "jaccard": 0.7448,
+        "share": 3
+    },
+    "Al-Si-Zn->Mg-Si-Zn": {
+        "jaccard": 0.7339,
+        "share": 2
+    },
+    "Cu-Mg-Si->Cu-Mg-Zn": {
+        "jaccard": 0.4721,
+        "share": 5
+    },
+    "Cu-Mg-Si->Cu-Si-Zn": {
+        "jaccard": 0.4898,
+        "share": 6
+    },
+    "Cu-Mg-Si->Mg-Si-Zn": {
+        "jaccard": 0.7252,
+        "share": 4
+    },
+    "Cu-Mg-Zn->Cu-Si-Zn": {
+        "jaccard": 0.3414,
+        "share": 4
+    },
+    "Cu-Mg-Zn->Mg-Si-Zn": {
+        "jaccard": 0.3395,
+        "share": 2
+    },
+    "Cu-Si-Zn->Mg-Si-Zn": {
+        "jaccard": 0.6077,
+        "share": 3
+    }
+}

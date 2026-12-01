@@ -1,0 +1,570 @@
+{
+    "dev_sys": {
+        "1phases": {
+            "LIQUID": [
+                0.00044894270050715497,
+                4
+            ],
+            "FCC_A1": [
+                0.014925373134328358,
+                66
+            ],
+            "LAVES_C15": [
+                0.0,
+                0
+            ],
+            "BCC_A2": [
+                0.014925373134328358,
+                6
+            ],
+            "GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "HCP_A3": [
+                0.014925373134328358,
+                2
+            ]
+        },
+        "2phases": {
+            "LIQUID+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+FCC_A1": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+CUMG2": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+LIQUID": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+LIQUID": [
+                0.0,
+                0
+            ],
+            "LIQUID+HCP_A3": [
+                0.0010918885520650307,
+                2
+            ],
+            "GAMMA_D83+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+BCC_A2": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "LIQUID+CUMG2": [
+                0.0,
+                0
+            ],
+            "HCP_A3+LIQUID": [
+                0.003316260893851063,
+                1
+            ],
+            "GAMMA_D83+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "BCC_A2+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "CUMG2+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+LIQUID": [
+                0.0,
+                0
+            ],
+            "LIQUID+BCC_A2": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+HCP_A3": [
+                0.0,
+                0
+            ],
+            "LIQUID+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "HCP_A3+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LIQUID": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LIQUID": [
+                0.0,
+                0
+            ],
+            "FCC_A1+BCC_A2": [
+                0.014925373134328358,
+                4
+            ],
+            "BCC_A2+HCP_A3": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+BCC_A2": [
+                0.0,
+                0
+            ],
+            "BCC_A2+FCC_A1": [
+                0.014925373134328358,
+                8
+            ]
+        },
+        "3phases": {
+            "LIQUID+LAVES_C15+CUMG2": [
+                0.0,
+                0
+            ],
+            "LIQUID+GAMMA_D83+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C36+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LAVES_C15+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LAVES_C15+FCC_A1": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+GAMMA_D83+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+GAMMA_D83+LIQUID": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+LIQUID+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+LIQUID+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LAVES_C36+LIQUID": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C15+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+FCC_A1+BCC_A2": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+GAMMA_D83+BCC_A2": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C36+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+LIQUID+CUMG2": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C15+BCC_A2": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+LIQUID+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LAVES_C15+BCC_A2": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+LIQUID+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LIQUID+CUMG2+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LIQUID+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+BCC_A2+FCC_A1": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+CUMG2+LIQUID": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LIQUID+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+LIQUID+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+GAMMA_D83+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+BCC_A2+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LIQUID+HCP_A3+BCC_A2": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LIQUID+HCP_A3": [
+                0.0,
+                0
+            ],
+            "BCC_A2+FCC_A1+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "HCP_A3+LIQUID+BCC_A2": [
+                0.0,
+                0
+            ]
+        }
+    },
+    "train_sys": {
+        "1phases": {
+            "LIQUID": [
+                0.014925373134328358,
+                1587
+            ],
+            "FCC_A1": [
+                0.004941626134460479,
+                98
+            ],
+            "LAVES_C15": [
+                0.0004390243618503691,
+                4
+            ],
+            "BCC_A2": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83": [
+                0.00533054089280817,
+                20
+            ],
+            "HCP_A3": [
+                0.011818394763582615,
+                19
+            ]
+        },
+        "2phases": {
+            "LIQUID+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C15": [
+                0.0019391281894088864,
+                132
+            ],
+            "LAVES_C15+FCC_A1": [
+                0.0010032244332503107,
+                56
+            ],
+            "LAVES_C15+CUMG2": [
+                0.0014214596202931995,
+                80
+            ],
+            "LIQUID+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+LIQUID": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+LIQUID": [
+                0.0,
+                0
+            ],
+            "LIQUID+HCP_A3": [
+                0.003822394334923056,
+                84
+            ],
+            "GAMMA_D83+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+BCC_A2": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C14": [
+                0.014925373134328358,
+                222
+            ],
+            "LIQUID+CUMG2": [
+                0.0030526310108090213,
+                17
+            ],
+            "HCP_A3+LIQUID": [
+                0.004353417090178986,
+                20
+            ],
+            "GAMMA_D83+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "BCC_A2+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "CUMG2+LAVES_C15": [
+                0.004850449423526758,
+                13
+            ],
+            "LAVES_C14+LIQUID": [
+                0.014925373134328358,
+                101
+            ],
+            "LIQUID+BCC_A2": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+HCP_A3": [
+                0.003732168072106312,
+                6
+            ],
+            "LIQUID+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "HCP_A3+GAMMA_D83": [
+                0.0037325804663684236,
+                4
+            ],
+            "GAMMA_D83+LIQUID": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LIQUID": [
+                0.0,
+                0
+            ],
+            "FCC_A1+BCC_A2": [
+                0.0,
+                0
+            ],
+            "BCC_A2+HCP_A3": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+BCC_A2": [
+                0.0,
+                0
+            ],
+            "BCC_A2+FCC_A1": [
+                0.0,
+                0
+            ]
+        },
+        "3phases": {
+            "LIQUID+LAVES_C15+CUMG2": [
+                0.0015671285557995532,
+                20
+            ],
+            "LIQUID+GAMMA_D83+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C36+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LAVES_C15+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LAVES_C15+FCC_A1": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+GAMMA_D83+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+GAMMA_D83+LIQUID": [
+                0.0,
+                0
+            ],
+            "LAVES_C14+LIQUID+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+LIQUID+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LAVES_C36+LIQUID": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C15+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+FCC_A1+BCC_A2": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+GAMMA_D83+BCC_A2": [
+                0.0,
+                0
+            ],
+            "LIQUID+LAVES_C36+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+LIQUID+CUMG2": [
+                0.0,
+                0
+            ],
+            "FCC_A1+LAVES_C15+BCC_A2": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+LIQUID+LAVES_C14": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LAVES_C15+BCC_A2": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+LIQUID+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LIQUID+CUMG2+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+LIQUID+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+BCC_A2+FCC_A1": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+CUMG2+LIQUID": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LIQUID+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+LIQUID+LAVES_C36": [
+                0.0,
+                0
+            ],
+            "LAVES_C36+GAMMA_D83+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "LAVES_C15+BCC_A2+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "LIQUID+HCP_A3+BCC_A2": [
+                0.0,
+                0
+            ],
+            "BCC_A2+LIQUID+HCP_A3": [
+                0.0,
+                0
+            ],
+            "BCC_A2+FCC_A1+LAVES_C15": [
+                0.0,
+                0
+            ],
+            "HCP_A3+LIQUID+BCC_A2": [
+                0.0,
+                0
+            ]
+        },
+        "1phases_comb_total": [
+            0.03745495928702999,
+            1728
+        ],
+        "2phases_comb_total": [
+            0.05775819890952167,
+            735
+        ],
+        "3phases_comb_total": [
+            0.0015671285557995532,
+            20
+        ],
+        "all_phases_comb": [
+            0.0967802867523512,
+            2483.0
+        ]
+    }
+}

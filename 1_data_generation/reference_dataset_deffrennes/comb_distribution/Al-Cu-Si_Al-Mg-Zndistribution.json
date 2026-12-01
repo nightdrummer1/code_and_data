@@ -1,0 +1,658 @@
+{
+    "dev_sys": {
+        "1phases": {
+            "FCC_A1": [
+                0.00641025641025641,
+                20
+            ],
+            "GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "HCP_A3": [
+                0.00854795296784247,
+                4
+            ],
+            "AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "LIQUID": [
+                0.01282051282051282,
+                963
+            ],
+            "DIAMOND_A4": [
+                0.0,
+                0
+            ]
+        },
+        "2phases": {
+            "DIAMOND_A4+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+FCC_A1": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+CU3SI_MT": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "LIQUID+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL9CU11": [
+                0.0,
+                0
+            ],
+            "FCC_A1+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "FCC_A1+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+FCC_A1": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+FCC_A1": [
+                0.0,
+                0
+            ],
+            "CU33SI7_A13+FCC_A1": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU15SI4_D86": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+HCP_A3": [
+                0.0,
+                0
+            ],
+            "HCP_A3+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA_2+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "FCC_A1+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "FCC_A1+HCP_A3": [
+                0.0,
+                0
+            ],
+            "HCP_A3+FCC_A1": [
+                0.0,
+                0
+            ],
+            "FCC_A1+CU33SI7_A13": [
+                0.0,
+                0
+            ],
+            "CU15SI4_D86+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "AL5CU8+AL9CU11": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+AL5CU8": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+CU3SI_MT": [
+                0.0,
+                0
+            ],
+            "CU15SI4_D86+HCP_A3": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU33SI7_A13": [
+                0.0,
+                0
+            ],
+            "CU33SI7_A13+CU15SI4_D86": [
+                0.0,
+                0
+            ],
+            "CU15SI4_D86+CU33SI7_A13": [
+                0.0,
+                0
+            ],
+            "CU3SI_LT+HCP_A3": [
+                0.0,
+                0
+            ],
+            "AL9CU11+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "AL9CU11+AL5CU8": [
+                0.0,
+                0
+            ],
+            "AL9CU11+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1": [
+                0.01282051282051282,
+                106
+            ]
+        },
+        "3phases": {
+            "LIQUID+DIAMOND_A4+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL2CU_C16+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "LIQUID+DIAMOND_A4+FCC_A1": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+ALCU_ETA_2+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+CU3SI_MT+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL5CU8+AL9CU11": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+GAMMA_D83+CU3SI_MT": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL5CU8+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+ALCU_ETA_2+AL9CU11": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+DIAMOND_A4+CU3SI_MT": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL9CU11+AL5CU8": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL9CU11+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "AL5CU8+DIAMOND_A4+AL9CU11": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL2CU_C16+LIQUID": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU_C16+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA_2+DIAMOND_A4+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU_C16+FCC_A1": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+FCC_A1+LIQUID": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+DIAMOND_A4+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "AL5CU8+DIAMOND_A4+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+DIAMOND_A4+AL5CU8": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+GAMMA_D83+AL5CU8": [
+                0.0,
+                0
+            ],
+            "FCC_A1+DIAMOND_A4+LIQUID": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+HCP_A3+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "FCC_A1+AL2CU_C16+LIQUID": [
+                0.0,
+                0
+            ],
+            "CU15SI4_D86+CU33SI7_A13+HCP_A3": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU3SI_LT+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU15SI4_D86+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "AL9CU11+DIAMOND_A4+AL5CU8": [
+                0.0,
+                0
+            ],
+            "AL9CU11+DIAMOND_A4+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+CU3SI_LT+HCP_A3": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+FCC_A1+LIQUID": [
+                0.0,
+                0
+            ]
+        }
+    },
+    "train_sys": {
+        "1phases": {
+            "FCC_A1": [
+                0.00564903049281157,
+                141
+            ],
+            "GAMMA_D83": [
+                0.0011018458308363827,
+                11
+            ],
+            "HCP_A3": [
+                0.0040058790196911736,
+                14
+            ],
+            "AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "LIQUID": [
+                0.01282051282051282,
+                760
+            ],
+            "DIAMOND_A4": [
+                0.008012820512820512,
+                4
+            ]
+        },
+        "2phases": {
+            "DIAMOND_A4+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+FCC_A1": [
+                0.006483036571862176,
+                178
+            ],
+            "DIAMOND_A4+CU3SI_MT": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "LIQUID+DIAMOND_A4": [
+                0.01282051282051282,
+                1130
+            ],
+            "DIAMOND_A4+AL9CU11": [
+                0.0,
+                0
+            ],
+            "FCC_A1+DIAMOND_A4": [
+                0.006009947425909634,
+                30
+            ],
+            "FCC_A1+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+FCC_A1": [
+                0.0006866830839174086,
+                2
+            ],
+            "AL2CU_C16+FCC_A1": [
+                0.0,
+                0
+            ],
+            "CU33SI7_A13+FCC_A1": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU15SI4_D86": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+HCP_A3": [
+                0.0008011049723756906,
+                2
+            ],
+            "HCP_A3+GAMMA_D83": [
+                0.0008010164622693625,
+                1
+            ],
+            "ALCU_ETA_2+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "FCC_A1+GAMMA_D83": [
+                0.0016025641025641025,
+                1
+            ],
+            "FCC_A1+HCP_A3": [
+                0.0,
+                0
+            ],
+            "HCP_A3+FCC_A1": [
+                0.0,
+                0
+            ],
+            "FCC_A1+CU33SI7_A13": [
+                0.0,
+                0
+            ],
+            "CU15SI4_D86+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "AL5CU8+AL9CU11": [
+                0.0016025641025641025,
+                1
+            ],
+            "LIQUID+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+AL5CU8": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+CU3SI_MT": [
+                0.0,
+                0
+            ],
+            "CU15SI4_D86+HCP_A3": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU33SI7_A13": [
+                0.0,
+                0
+            ],
+            "CU33SI7_A13+CU15SI4_D86": [
+                0.0,
+                0
+            ],
+            "CU15SI4_D86+CU33SI7_A13": [
+                0.0,
+                0
+            ],
+            "CU3SI_LT+HCP_A3": [
+                0.0,
+                0
+            ],
+            "AL9CU11+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "AL9CU11+AL5CU8": [
+                0.0016025641025641025,
+                0
+            ],
+            "AL9CU11+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1": [
+                0.01282051282051282,
+                74
+            ]
+        },
+        "3phases": {
+            "LIQUID+DIAMOND_A4+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL2CU_C16+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "LIQUID+DIAMOND_A4+FCC_A1": [
+                0.0019406048382491182,
+                155
+            ],
+            "DIAMOND_A4+ALCU_ETA_2+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+CU3SI_MT+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL5CU8+AL9CU11": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+GAMMA_D83+CU3SI_MT": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL5CU8+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+ALCU_ETA_2+AL9CU11": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+DIAMOND_A4+CU3SI_MT": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL9CU11+AL5CU8": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+AL9CU11+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "AL5CU8+DIAMOND_A4+AL9CU11": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC_A1+DIAMOND_A4": [
+                0.0024039789703638537,
+                12
+            ],
+            "DIAMOND_A4+AL2CU_C16+LIQUID": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU_C16+DIAMOND_A4": [
+                0.0,
+                0
+            ],
+            "ALCU_ETA_2+DIAMOND_A4+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU_C16+FCC_A1": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+FCC_A1+LIQUID": [
+                0.002403669074939793,
+                8
+            ],
+            "LIQUID+FCC_A1+AL2CU_C16": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+DIAMOND_A4+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "AL5CU8+DIAMOND_A4+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+DIAMOND_A4+AL5CU8": [
+                0.0,
+                0
+            ],
+            "DIAMOND_A4+GAMMA_D83+AL5CU8": [
+                0.0,
+                0
+            ],
+            "FCC_A1+DIAMOND_A4+LIQUID": [
+                0.0010683760683760683,
+                1
+            ],
+            "GAMMA_D83+HCP_A3+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "FCC_A1+AL2CU_C16+LIQUID": [
+                0.0,
+                0
+            ],
+            "CU15SI4_D86+CU33SI7_A13+HCP_A3": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU3SI_LT+GAMMA_D83": [
+                0.0,
+                0
+            ],
+            "HCP_A3+CU15SI4_D86+CU3SI_LT": [
+                0.0,
+                0
+            ],
+            "AL9CU11+DIAMOND_A4+AL5CU8": [
+                0.0,
+                0
+            ],
+            "AL9CU11+DIAMOND_A4+ALCU_ETA_2": [
+                0.0,
+                0
+            ],
+            "GAMMA_D83+CU3SI_LT+HCP_A3": [
+                0.0,
+                0
+            ],
+            "AL2CU_C16+FCC_A1+LIQUID": [
+                0.0,
+                0
+            ]
+        },
+        "1phases_comb_total": [
+            0.031590088676672456,
+            930
+        ],
+        "2phases_comb_total": [
+            0.04523050646505222,
+            1419
+        ],
+        "3phases_comb_total": [
+            0.007816628951928833,
+            176
+        ],
+        "all_phases_comb": [
+            0.08463722409365351,
+            2525.0
+        ]
+    }
+}

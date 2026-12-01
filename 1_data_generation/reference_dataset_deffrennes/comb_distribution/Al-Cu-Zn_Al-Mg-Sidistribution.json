@@ -1,0 +1,786 @@
+{
+    "dev_sys": {
+        "1phases": {
+            "LIQUID": [
+                0.001040702497185115,
+                27
+            ],
+            "FCC": [
+                0.0,
+                0
+            ],
+            "GAMMA1": [
+                0.0,
+                0
+            ],
+            "BCC": [
+                0.0,
+                0
+            ],
+            "EPS": [
+                0.0,
+                0
+            ],
+            "GAMMA2": [
+                0.0,
+                0
+            ],
+            "DELTA": [
+                0.0,
+                0
+            ],
+            "AL2CU": [
+                0.0,
+                0
+            ]
+        },
+        "2phases": {
+            "LIQUID+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC": [
+                0.0,
+                0
+            ],
+            "LIQUID+EPS": [
+                0.0,
+                0
+            ],
+            "GAMMA1+GAMMA2": [
+                0.0,
+                0
+            ],
+            "EPS+LIQUID": [
+                0.0,
+                0
+            ],
+            "FCC+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+EPS": [
+                0.0,
+                0
+            ],
+            "BCC+GAMMA1": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU": [
+                0.0,
+                0
+            ],
+            "GAMMA2+GAMMA1": [
+                0.0,
+                0
+            ],
+            "GAMMA1+BCC": [
+                0.0,
+                0
+            ],
+            "DELTA+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "FCC+BCC": [
+                0.0,
+                0
+            ],
+            "EPS+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "BCC+FCC": [
+                0.0,
+                0
+            ],
+            "GAMMA1+FCC": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+GAMMA2": [
+                0.0,
+                0
+            ],
+            "AL2CU+ETA2": [
+                0.0,
+                0
+            ],
+            "BCC+GAMMA2": [
+                0.0,
+                0
+            ],
+            "GAMMA2+EPS": [
+                0.0,
+                0
+            ],
+            "AL2CU+FCC": [
+                0.0,
+                0
+            ],
+            "FCC+AL2CU": [
+                0.0,
+                0
+            ],
+            "DELTA+GAMMA2": [
+                0.0,
+                0
+            ],
+            "GAMMA2+BCC": [
+                0.0,
+                0
+            ],
+            "GAMMA2+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "GAMMA1+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "EPS+GAMMA2": [
+                0.0,
+                0
+            ],
+            "EPS+DELTA": [
+                0.0,
+                0
+            ],
+            "GAMMA1+AL5CU8": [
+                0.0,
+                0
+            ],
+            "FCC+GAMMA1": [
+                0.0,
+                0
+            ],
+            "DELTA+EPS": [
+                0.0,
+                0
+            ],
+            "GAMMA2+DELTA": [
+                0.0,
+                0
+            ],
+            "ETA2+AL2CU": [
+                0.0,
+                0
+            ],
+            "AL5CU8+AL9CU11": [
+                0.0,
+                0
+            ],
+            "AL9CU11+AL5CU8": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL2CU": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+DELTA": [
+                0.0,
+                0
+            ],
+            "AL9CU11+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU8+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL9CU11": [
+                0.0,
+                0
+            ],
+            "AL9CU11+ETA2": [
+                0.0,
+                0
+            ],
+            "AL2CU+AL5CU4ZN": [
+                0.0,
+                0
+            ]
+        },
+        "3phases": {
+            "DELTA+AL5CU4ZN+GAMMA2": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL5CU4ZN+AL2CU": [
+                0.0,
+                0
+            ],
+            "GAMMA1+AL5CU4ZN+GAMMA2": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+LIQUID+EPS": [
+                0.0,
+                0
+            ],
+            "EPS+LIQUID+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU8+AL5CU4ZN+GAMMA2": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL5CU4ZN+EPS": [
+                0.0,
+                0
+            ],
+            "EPS+AL5CU4ZN+LIQUID": [
+                0.0,
+                0
+            ],
+            "DELTA+AL5CU4ZN+EPS": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL2CU+ETA2": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU+FCC": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC+AL2CU": [
+                0.0,
+                0
+            ],
+            "AL2CU+AL5CU4ZN+ETA2": [
+                0.0,
+                0
+            ],
+            "DELTA+GAMMA2+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL5CU8+AL9CU11": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+LIQUID+AL2CU": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL5CU8+GAMMA2": [
+                0.0,
+                0
+            ],
+            "GAMMA1+AL5CU4ZN+AL5CU8": [
+                0.0,
+                0
+            ],
+            "FCC+AL2CU+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL2CU+AL5CU4ZN+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+GAMMA2+AL5CU8": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+ETA2+AL2CU": [
+                0.0,
+                0
+            ],
+            "BCC+GAMMA1+GAMMA2": [
+                0.0,
+                0
+            ],
+            "GAMMA2+GAMMA1+BCC": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+GAMMA1+GAMMA2": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL2CU+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+GAMMA2+GAMMA1": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL9CU11+ETA2": [
+                0.0,
+                0
+            ],
+            "GAMMA2+AL5CU4ZN+AL5CU8": [
+                0.0,
+                0
+            ],
+            "GAMMA1+GAMMA2+BCC": [
+                0.0,
+                0
+            ],
+            "GAMMA2+AL5CU4ZN+DELTA": [
+                0.0,
+                0
+            ],
+            "ETA2+AL2CU+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "GAMMA2+BCC+GAMMA1": [
+                0.0,
+                0
+            ],
+            "BCC+GAMMA1+FCC": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+ETA2+AL9CU11": [
+                0.0,
+                0
+            ],
+            "GAMMA1+BCC+GAMMA2": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL9CU11+AL5CU8": [
+                0.0,
+                0
+            ],
+            "GAMMA1+GAMMA2+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "GAMMA2+GAMMA1+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "DELTA+GAMMA2+EPS": [
+                0.0,
+                0
+            ],
+            "GAMMA2+EPS+DELTA": [
+                0.0,
+                0
+            ],
+            "DELTA+EPS+AL5CU4ZN": [
+                0.0,
+                0
+            ]
+        }
+    },
+    "train_sys": {
+        "1phases": {
+            "LIQUID": [
+                0.00685128718063257,
+                1421
+            ],
+            "FCC": [
+                0.0,
+                0
+            ],
+            "GAMMA1": [
+                0.0,
+                0
+            ],
+            "BCC": [
+                0.0,
+                0
+            ],
+            "EPS": [
+                0.0,
+                0
+            ],
+            "GAMMA2": [
+                0.0,
+                0
+            ],
+            "DELTA": [
+                0.0,
+                0
+            ],
+            "AL2CU": [
+                0.0,
+                0
+            ]
+        },
+        "2phases": {
+            "LIQUID+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC": [
+                0.0,
+                0
+            ],
+            "LIQUID+EPS": [
+                0.0,
+                0
+            ],
+            "GAMMA1+GAMMA2": [
+                0.0,
+                0
+            ],
+            "EPS+LIQUID": [
+                0.0,
+                0
+            ],
+            "FCC+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+EPS": [
+                0.0,
+                0
+            ],
+            "BCC+GAMMA1": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU": [
+                0.0,
+                0
+            ],
+            "GAMMA2+GAMMA1": [
+                0.0,
+                0
+            ],
+            "GAMMA1+BCC": [
+                0.0,
+                0
+            ],
+            "DELTA+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "FCC+BCC": [
+                0.0,
+                0
+            ],
+            "EPS+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "BCC+FCC": [
+                0.0,
+                0
+            ],
+            "GAMMA1+FCC": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+GAMMA2": [
+                0.0,
+                0
+            ],
+            "AL2CU+ETA2": [
+                0.0,
+                0
+            ],
+            "BCC+GAMMA2": [
+                0.0,
+                0
+            ],
+            "GAMMA2+EPS": [
+                0.0,
+                0
+            ],
+            "AL2CU+FCC": [
+                0.0,
+                0
+            ],
+            "FCC+AL2CU": [
+                0.0,
+                0
+            ],
+            "DELTA+GAMMA2": [
+                0.0,
+                0
+            ],
+            "GAMMA2+BCC": [
+                0.0,
+                0
+            ],
+            "GAMMA2+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "GAMMA1+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "EPS+GAMMA2": [
+                0.0,
+                0
+            ],
+            "EPS+DELTA": [
+                0.0,
+                0
+            ],
+            "GAMMA1+AL5CU8": [
+                0.0,
+                0
+            ],
+            "FCC+GAMMA1": [
+                0.0,
+                0
+            ],
+            "DELTA+EPS": [
+                0.0,
+                0
+            ],
+            "GAMMA2+DELTA": [
+                0.0,
+                0
+            ],
+            "ETA2+AL2CU": [
+                0.0,
+                0
+            ],
+            "AL5CU8+AL9CU11": [
+                0.0013297872340425532,
+                1
+            ],
+            "AL9CU11+AL5CU8": [
+                0.0013297872340425532,
+                0
+            ],
+            "AL5CU4ZN+AL2CU": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+DELTA": [
+                0.0,
+                0
+            ],
+            "AL9CU11+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU8+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL9CU11": [
+                0.0,
+                0
+            ],
+            "AL9CU11+ETA2": [
+                0.0,
+                0
+            ],
+            "AL2CU+AL5CU4ZN": [
+                0.0,
+                0
+            ]
+        },
+        "3phases": {
+            "DELTA+AL5CU4ZN+GAMMA2": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL5CU4ZN+AL2CU": [
+                0.0,
+                0
+            ],
+            "GAMMA1+AL5CU4ZN+GAMMA2": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+LIQUID+EPS": [
+                0.0,
+                0
+            ],
+            "EPS+LIQUID+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU8+AL5CU4ZN+GAMMA2": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL5CU4ZN+EPS": [
+                0.0,
+                0
+            ],
+            "EPS+AL5CU4ZN+LIQUID": [
+                0.0,
+                0
+            ],
+            "DELTA+AL5CU4ZN+EPS": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL2CU+ETA2": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU+FCC": [
+                0.0,
+                0
+            ],
+            "LIQUID+FCC+AL2CU": [
+                0.0,
+                0
+            ],
+            "AL2CU+AL5CU4ZN+ETA2": [
+                0.0,
+                0
+            ],
+            "DELTA+GAMMA2+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL5CU8+AL9CU11": [
+                0.0,
+                0
+            ],
+            "LIQUID+AL2CU+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+LIQUID+AL2CU": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL5CU8+GAMMA2": [
+                0.0,
+                0
+            ],
+            "GAMMA1+AL5CU4ZN+AL5CU8": [
+                0.0,
+                0
+            ],
+            "FCC+AL2CU+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL2CU+AL5CU4ZN+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+GAMMA2+AL5CU8": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+ETA2+AL2CU": [
+                0.0,
+                0
+            ],
+            "BCC+GAMMA1+GAMMA2": [
+                0.0,
+                0
+            ],
+            "GAMMA2+GAMMA1+BCC": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+GAMMA1+GAMMA2": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL2CU+LIQUID": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+GAMMA2+GAMMA1": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL9CU11+ETA2": [
+                0.0,
+                0
+            ],
+            "GAMMA2+AL5CU4ZN+AL5CU8": [
+                0.0,
+                0
+            ],
+            "GAMMA1+GAMMA2+BCC": [
+                0.0,
+                0
+            ],
+            "GAMMA2+AL5CU4ZN+DELTA": [
+                0.0,
+                0
+            ],
+            "ETA2+AL2CU+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "GAMMA2+BCC+GAMMA1": [
+                0.0,
+                0
+            ],
+            "BCC+GAMMA1+FCC": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+ETA2+AL9CU11": [
+                0.0,
+                0
+            ],
+            "GAMMA1+BCC+GAMMA2": [
+                0.0,
+                0
+            ],
+            "AL5CU4ZN+AL9CU11+AL5CU8": [
+                0.0,
+                0
+            ],
+            "GAMMA1+GAMMA2+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "GAMMA2+GAMMA1+AL5CU4ZN": [
+                0.0,
+                0
+            ],
+            "DELTA+GAMMA2+EPS": [
+                0.0,
+                0
+            ],
+            "GAMMA2+EPS+DELTA": [
+                0.0,
+                0
+            ],
+            "DELTA+EPS+AL5CU4ZN": [
+                0.0,
+                0
+            ]
+        },
+        "1phases_comb_total": [
+            0.00685128718063257,
+            1421
+        ],
+        "2phases_comb_total": [
+            0.0026595744680851063,
+            1
+        ],
+        "3phases_comb_total": [
+            0.0,
+            0
+        ],
+        "all_phases_comb": [
+            0.009510861648717676,
+            1422.0
+        ]
+    }
+}
